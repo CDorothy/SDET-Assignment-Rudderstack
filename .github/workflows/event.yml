@@ -18,6 +18,12 @@ jobs:
       uses: actions/setup-node@v4
       with:
         node-version: lts/*
+    - name: Set up env
+      run: |
+          echo "USERNAME=$USERNAME" >> $GITHUB_ENV
+          echo "PASSWORD=$PASSWORD" >> $GITHUB_ENV
+          echo "ENV=qa" >> $GITHUB_ENV
+          
     - name: Install dependencies
       run: npm ci
     - name: Install Playwright Browsers

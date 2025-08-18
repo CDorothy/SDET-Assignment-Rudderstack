@@ -29,7 +29,7 @@ Tech Stack:
 
 How the Flow Works -
 
-a. Login: Use loginPage to authenticate with USERNAME/PASSWORD.
+a. Login: Use loginPage to authenticate with USERNAME/PASSWORD. Also before running test specify the environment by using export ENV="qa"/"dev"/"prod" command in terminal(for bash/linux).
 
 b. Extract Keys: ConnectionsPage reads Data Plane URL and Write Key from the connection section in UI .
 
